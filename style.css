@@ -1,0 +1,181 @@
+
+body {
+  font-family: Arial, sans-serif;
+  margin: 20px;
+  background: #fff3e0;
+  color: #593b29;
+}
+
+.app {
+  max-width: 650px;
+}
+
+.app-header {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.app-icon {
+  width: 32px;
+  height: 32px;
+}
+
+h1 {
+  font-size: 28px;
+  color: #b85c24;
+}
+
+h2 {
+  font-size: 20px;
+  margin-bottom: 4px;
+  color: #b85c24;
+}
+
+.todo-form {
+  margin: 20px 0;
+}
+
+.todo-form label {
+  display: block;
+  margin-bottom: 4px;
+  font-weight: bold;
+}
+
+.form-row {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  margin-bottom: 12px;
+}
+
+.form-row input {
+  width: 230px;
+  max-width: 65%;
+  padding: 12px;
+  font-size: 16px;
+  background: #fffaf5;
+  border: 1px solid #d9ab83;
+  border-radius: 8px;
+  box-sizing: border-box;
+  min-width: 0;
+}
+
+.form-row input[type="date"] {
+  width: 170px;
+}
+
+/* ボタン共通 */
+button {
+  font-size: 16px;
+  font-weight: bold;
+  padding: 12px 24px;
+  min-height: 48px;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+}
+
+/* 追加ボタン */
+button[type="submit"] {
+  background: #c65d24;
+  color: white;
+}
+
+button[type="submit"]:hover {
+  background: #a94a19;
+}
+
+.section-heading {
+  margin-top: 24px;
+}
+
+.todo-list {
+  padding-left: 0;
+  list-style: none;
+}
+
+.todo-item {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 10px;
+  margin: 12px 0;
+  padding: 14px;
+  background: #fffaf5;
+  border: 1px solid #eac9a7;
+  border-radius: 10px;
+}
+
+/* チェックボックス */
+.todo-item input[type="checkbox"] {
+  width: 24px;
+  height: 24px;
+  accent-color: #c65d24;
+  cursor: pointer;
+}
+
+.todo-text {
+  flex: 1;
+  min-width: 0;
+  font-size: 16px;
+  overflow-wrap: anywhere;
+}
+
+.todo-date {
+  font-size: 14px;
+  color: #94603c;
+}
+
+.todo-date:empty {
+  display: none;
+}
+
+/* 締め切りまで3日以内 */
+.todo-item.urgent {
+  background: #ffe0b2;
+  border-color: #e8a04b;
+}
+
+.urgent .todo-date {
+  color: #a65312;
+  font-weight: bold;
+}
+
+/* 締め切りを過ぎている */
+.todo-item.overdue {
+  background: #ffcccc;
+  border-color: #df7777;
+}
+
+.overdue .todo-date {
+  color: #b32626;
+  font-weight: bold;
+}
+
+/* 完了済み */
+.completed {
+  background: #f3e3d3;
+}
+
+.completed .todo-text {
+  text-decoration: line-through;
+  color: #927d6b;
+}
+
+/* 削除ボタン */
+.delete-button {
+  margin-left: 8px;
+  background: #f4c4b0;
+  color: #873e25;
+}
+
+.delete-button:hover {
+  background: #edac91;
+}
+
+footer {
+  margin-top: 32px;
+  font-size: 12px;
+  color: #94745d;
+}
